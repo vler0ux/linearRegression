@@ -1,0 +1,21 @@
+P2C1_clients/*
+
+# Environnements virtuels
+venv/
+env/
+seattle/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Données
+*.csv
+*.data
+*.xlsx
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fichiers système
+.DS_Store
